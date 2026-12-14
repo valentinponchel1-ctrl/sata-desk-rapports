@@ -1,0 +1,344 @@
+{
+ "ecrit_le": "2026-12-14T19:20:07+01:00",
+ "semaine_debut": "2026-12-14",
+ "these": {
+  "titre": "Trois hausses de taux attendues, mais le dollar garde l'avantage",
+  "resume": "La BoE, la BCE et la BoJ devraient relever leurs taux jeudi et vendredi. C'est presque tout dans les prix : le message sur 2027 comptera plus que la hausse. La Fed, elle, prévoit encore deux hausses en 2027. Le dollar reste devant, le CAD, l'AUD et le CHF derrière. La livre est la plus exposée à une déception.",
+  "points": [
+   "Fed à 4,00-4,25 % depuis le 9 décembre. Sa prévision médiane pour fin 2027 passe de 4,1 % à 4,6 %.",
+   "Inflation canadienne à 2,4 % lundi, contre 2,6 % attendu. Une hausse de la BoC en janvier n'est plus cotée qu'à 16 %.",
+   "Climat nerveux : S&P 500 à -7,1 % en un mois, VIX à 24. Le pétrole WTI perd 12 % en un mois."
+  ],
+  "regime": "risk-off"
+ },
+ "actifs": {
+  "USD": {
+   "biais": "haussier",
+   "conviction": 4,
+   "resume": "Le dollar cumule le taux le plus haut après l'Australie, une Fed ferme et un statut de refuge. L'indice DXY a atteint 105,90 lundi, un plus haut de l'année. Frein : l'emploi a stagné en novembre (-6 000) et beaucoup est déjà dans les prix.",
+   "moteurs": [
+    "Le marché intègre environ 21 pb de hausse d'ici janvier, soit une hausse presque complète.",
+    "Inflation sous-jacente à 2,9 % en novembre, contre 2,6 % en septembre.",
+    "Chômage à 4,0 %, mais créations d'emplois à -6 000 en novembre."
+   ],
+   "banque_centrale": "Fed à 4,00-4,25 %, vote 12-0 le 9 décembre. Deux hausses prévues en 2027 selon la médiane. Prochaine décision le 27 janvier.",
+   "invalidation": "PPI et ventes au détail nettement sous les attentes, avec un recul des paris sur une hausse en janvier."
+  },
+  "EUR": {
+   "biais": "neutre",
+   "conviction": 2,
+   "resume": "La hausse de jeudi est acquise, donc sans effet propre. L'inflation recule (3,7 % contre 4,0 %), ce qui affaiblit l'idée d'une suite rapide. Les ventes à découvert sont déjà extrêmes (centile 6), ce qui limite la baisse et peut amplifier un rebond.",
+   "moteurs": [
+    "Inflation sous-jacente à 2,4 % en novembre, contre 2,6 % en octobre.",
+    "Spéculateurs très vendeurs : -82 516 contrats, centile 6 sur 3 ans.",
+    "Stocks de gaz à environ 61 % : un hiver froid relancerait l'inflation et pèserait sur la croissance."
+   ],
+   "banque_centrale": "Dépôt attendu à 2,75 % (contre 2,50 %) par les 73 économistes de Reuters. 38 sur 73 voient une autre hausse au premier trimestre.",
+   "invalidation": "Lagarde annonce clairement une hausse en mars (haussier), ou EUR/USD clôture nettement sous 1,07 après la BCE (baissier)."
+  },
+  "GBP": {
+   "biais": "baissier",
+   "conviction": 2,
+   "resume": "Le moteur est neutre (+15) grâce au taux de 4 %. Je suis plus prudent : le marché attend environ 47 pb de hausses après jeudi, alors que le PIB a stagné en octobre et que le comité est divisé. Une déception est plus probable qu'une bonne surprise.",
+   "moteurs": [
+    "Environ 47 pb de hausses intégrés après jeudi, contre 22 pb pour la BCE.",
+    "Chômage à 4,6 % et salaires réguliers du privé ralentis à 3,1 %.",
+    "Inflation à 3,6 % en octobre : c'est l'argument qui soutient encore la livre."
+   ],
+   "banque_centrale": "BoE à 4,00 %. 34 économistes sur 60 attendent 4,25 % jeudi. Goldman Sachs et Deutsche Bank prévoient un vote serré, 5 contre 4.",
+   "invalidation": "Inflation britannique au-dessus de 3,7 % mercredi, puis hausse jeudi avec au moins 6 voix et un ton ferme."
+  },
+  "CAD": {
+   "biais": "baissier",
+   "conviction": 3,
+   "resume": "L'inflation de novembre a surpris à la baisse (2,4 %) et le pétrole chute. La BoC a moins de raisons de continuer. Le moteur est neutre (-10), mais il compte encore un taux de 2,50 % et l'inflation d'octobre : les chiffres frais sont plus défavorables.",
+   "moteurs": [
+    "Inflation médiane à 2,0 % et tronquée à 1,7 % : la hausse de l'essence ne s'est pas diffusée.",
+    "Pétrole WTI à -12,3 % en un mois, autour de 78 $.",
+    "Soutien : chômage en baisse à 6,4 % et 24 000 emplois créés en novembre."
+   ],
+   "banque_centrale": "BoC à 2,75 % depuis le 9 décembre, au milieu de sa zone neutre. Pause attendue : 16 % de chances d'une hausse le 27 janvier.",
+   "invalidation": "Rebond net du pétrole sur une escalade avec l'Iran, ou Macklem qui, mardi, garde ouverte une hausse en janvier."
+  },
+  "AUD": {
+   "biais": "baissier",
+   "conviction": 3,
+   "resume": "Le moteur est neutre (+17) car le taux de 4,85 % est le plus haut du groupe. Mais une devise suit la direction attendue : le marché prévoit des baisses en 2027, l'emploi s'est retourné et les actions chutent. Attention aux ventes déjà fortes (centile 10).",
+   "moteurs": [
+    "Environ 57 pb de baisses intégrés sur 12 mois. NAB en prévoit 100 à partir de mai.",
+    "43 500 emplois perdus en octobre, chômage à 4,9 % contre 4,7 %.",
+    "AUD/USD à -5,2 % en un mois, au plus bas de l'année lundi."
+   ],
+   "banque_centrale": "RBA à 4,85 %, statu quo le 8 décembre après cinq hausses en 2026. Bullock n'exclut pas une autre hausse. Prochaine réunion le 9 février.",
+   "invalidation": "Emploi australien bien au-dessus de 20 500 et chômage sous 4,9 % dans la nuit de mercredi à jeudi."
+  },
+  "NZD": {
+   "biais": "neutre",
+   "conviction": 2,
+   "resume": "La RBNZ est l'une des plus fermes et annonce d'autres hausses, ce qui distingue le NZD de l'AUD. Mais le climat de risque est mauvais et la consommation reste molle. Les deux forces s'annulent. Le moteur compte encore un taux de 2,75 %, il est à 3 %.",
+   "moteurs": [
+    "Inflation à 3,7 % au troisième trimestre, attendue à 4,3 % au quatrième par la RBNZ.",
+    "Devise sensible au risque, et S&P 500 à -7,1 % en un mois.",
+    "Spéculateurs vendeurs : -52 069 contrats, centile 13 sur 3 ans."
+   ],
+   "banque_centrale": "RBNZ à 3,00 % depuis le 9 décembre, par consensus. D'autres hausses sont jugées probables, mais pas à chaque réunion.",
+   "invalidation": "PIB mercredi soir loin de 0,5 % : au-dessus, biais haussier ; proche de zéro, biais baissier."
+  },
+  "CHF": {
+   "biais": "baissier",
+   "conviction": 2,
+   "resume": "Le franc ne rapporte rien (0 %) et sert à financer des placements mieux payés : USD/CHF gagne 3,7 % en un mois. Mais le marché cote environ 65 % de chances d'une hausse de la BNS en mars. Ce pari soutient le franc et limite ma conviction.",
+   "moteurs": [
+    "Écart de plus de 4 points avec le taux de la Fed.",
+    "Frein à la baisse : la BNS a relevé sa prévision d'inflation 2027 de 0,8 % à 0,9 % et se dit prête à agir.",
+    "Risque inverse : c'est une valeur refuge si la baisse des actions devient une panique."
+   ],
+   "banque_centrale": "BNS à 0 % le 10 décembre, sixième statu quo de suite. Elle se dit prête à intervenir sur le franc. Prochaine décision le 18 mars.",
+   "invalidation": "Chances d'une hausse en mars nettement au-dessus de 80 %, ou franc qui monte contre le dollar pendant une chute des actions."
+  },
+  "JPY": {
+   "biais": "neutre",
+   "conviction": 2,
+   "resume": "La BoJ devrait monter son taux, mais le marché le sait déjà. L'écart de taux avec les États-Unis pèse sur le yen, la menace d'intervention le protège près de 162 par dollar. Le risque est donc un mouvement brutal dans les deux sens.",
+   "moteurs": [
+    "USD/JPY a touché 161,98 lundi, son plus haut depuis fin juillet.",
+    "Tokyo promet une action « décisive » : avertissement répété le 11 décembre.",
+    "Enquête Tankan : le moral des grands industriels monte à +27, contre +24."
+   ],
+   "banque_centrale": "BoJ à 1,25 %. Les 70 économistes de Reuters attendent 1,50 % vendredi. La plupart voient ensuite 1,75 % d'ici fin mars.",
+   "invalidation": "Ueda annonce une suite rapide ou Tokyo intervient (haussier) ; USD/JPY tient au-dessus de 162 sans réaction (baissier)."
+  },
+  "XAU": {
+   "biais": "neutre",
+   "conviction": 2,
+   "resume": "L'or perd 5,2 % en un mois alors que les taux réels ont peu bougé (+1 pb). Le dollar (+2,4 %) et l'attente de hausses de la Fed expliquent l'essentiel. Les achats officiels et des positions déjà légères limitent la baisse.",
+   "moteurs": [
+    "Taux réel américain à 10 ans élevé, à 2,79 %, mais en recul de 11 pb sur une semaine.",
+    "Positions acheteuses au centile 10 sur 3 ans : une bonne partie des ventes semble faite.",
+    "Iran : en 2026, les tensions ont souvent fait baisser l'or, car le pétrole cher nourrit l'attente de hausses de taux."
+   ],
+   "banque_centrale": "Les taux réels restent un frein. Les banques centrales ont acheté 40 tonnes nettes en octobre, dont 26 pour la Chine.",
+   "invalidation": "Baissier sous 3 641 $ au comptant, le plus bas du 11 décembre. Haussier si le taux réel à 10 ans passe sous 2,7 %."
+  }
+ },
+ "paires": [
+  {
+   "paire": "USDCAD",
+   "sens": "haussier",
+   "idee": "La Fed prévoit encore des hausses, la BoC a de bonnes raisons de s'arrêter. Inflation canadienne et pétrole vont dans le même sens.",
+   "catalyseur": "Discours de Macklem et PPI américain mardi, ventes au détail mercredi.",
+   "invalidation": "Macklem ouvre la porte à une hausse en janvier, ou le pétrole efface sa chute de la semaine dernière."
+  },
+  {
+   "paire": "AUDUSD",
+   "sens": "baissier",
+   "idee": "Le marché prévoit des baisses en Australie et des hausses aux États-Unis. Le recul des actions ajoute de la pression.",
+   "catalyseur": "Emploi australien dans la nuit de mercredi à jeudi.",
+   "invalidation": "Emploi solide et chômage sous 4,9 %. Les ventes déjà fortes rendraient le rebond vif."
+  },
+  {
+   "paire": "USDCHF",
+   "sens": "haussier",
+   "idee": "Plus de 4 points d'écart de taux, le plus grand du groupe contre le dollar. Le pari d'une hausse suisse en mars est déjà en partie dans les prix.",
+   "catalyseur": "PPI mardi et ventes au détail américaines mercredi.",
+   "invalidation": "Panique sur les actions qui profite au franc, ou retour sous 0,8529, le niveau d'avant la BNS."
+  },
+  {
+   "paire": "EURGBP",
+   "sens": "haussier",
+   "idee": "Le moteur penche pour la livre (-27). Mais le marché attend deux fois plus de hausses de la BoE que de la BCE après jeudi : la livre a plus à perdre.",
+   "catalyseur": "Emploi mardi, inflation mercredi, puis vote de la BoE jeudi.",
+   "invalidation": "Inflation britannique au-dessus de 3,7 %, ou cassure de 0,8320, le bas de la zone récente."
+  }
+ ],
+ "annonces": [
+  {
+   "cle": "2026-12-17-gbp-official-bank-rate",
+   "avis": "Hausse à 4,25 % probable, mais serrée. Le marché la cote à environ 75 %. Un statu quo surprendrait : la livre chuterait plus qu'elle ne monterait sur une hausse.",
+   "issue": "conforme",
+   "si_haut": "Hausse plus forte que 25 pb : très improbable, la livre bondirait.",
+   "si_bas": "Statu quo à 4,00 % : chute rapide de la livre, EUR/GBP en hausse.",
+   "confiance": 3,
+   "titre_fr": "Taux directeur de la BoE"
+  },
+  {
+   "cle": "2026-12-17-gbp-mpc-official-bank-rate-votes",
+   "avis": "J'attends 5 voix contre 4, plus serré que les 6 contre 3 prévus. Un comité si divisé rend une hausse en février peu probable : négatif pour la livre.",
+   "issue": "en dessous",
+   "si_haut": "6 voix ou plus pour la hausse : soutien à la livre.",
+   "si_bas": "5 voix contre 4 : la hausse paraît être la dernière, la livre recule.",
+   "confiance": 3,
+   "titre_fr": "Votes du comité de la BoE"
+  },
+  {
+   "cle": "2026-12-17-eur-main-refinancing-rate",
+   "avis": "Hausse de 25 pb presque acquise : refinancement à 2,90 %, dépôt à 2,75 %. Les 73 économistes de Reuters l'attendent. L'effet direct sur l'euro devrait être faible.",
+   "issue": "conforme",
+   "si_haut": "Hausse de 50 pb : quasi exclue, l'euro bondirait.",
+   "si_bas": "Pas de hausse : choc, forte baisse de l'euro.",
+   "confiance": 5,
+   "titre_fr": "Taux de refinancement de la BCE"
+  },
+  {
+   "cle": "2026-12-17-eur-ecb-press-conference",
+   "avis": "C'est le vrai moment pour l'euro. Lagarde part en février et l'inflation recule. Je l'attends sans engagement pour mars, donc un peu plus souple que ce que le marché espère.",
+   "issue": "en dessous",
+   "si_haut": "Une hausse en mars clairement évoquée : rebond de l'euro, ventes à découvert rachetées.",
+   "si_bas": "Aucune promesse après décembre : l'euro glisse vers son plus bas de l'année.",
+   "confiance": 2,
+   "titre_fr": "Conférence de presse de la BCE"
+  },
+  {
+   "cle": "2026-12-17-jpy-boj-policy-rate",
+   "avis": "Hausse à 1,50 % attendue par les 70 économistes de Reuters. Elle est dans les prix : le yen peut même baisser après, si rien n'est dit sur la suite.",
+   "issue": "conforme",
+   "si_haut": "Hausse plus forte que prévu : le yen s'envole, les actions souffrent.",
+   "si_bas": "Statu quo : USD/JPY passe 162, le risque d'intervention devient très élevé.",
+   "confiance": 4,
+   "titre_fr": "Taux directeur de la BoJ"
+  },
+  {
+   "cle": "2026-12-18-jpy-boj-press-conference",
+   "avis": "Ueda évite de s'engager sur le rythme. J'attends un ton prudent, plutôt défavorable au yen. Mais près de 162 par dollar, Tokyo peut réagir et inverser le mouvement.",
+   "issue": "en dessous",
+   "si_haut": "Prochaine hausse annoncée proche : le yen monte nettement.",
+   "si_bas": "Pas de calendrier : le yen baisse, la menace d'intervention limite le recul.",
+   "confiance": 3,
+   "titre_fr": "Conférence de presse de la BoJ"
+  },
+  {
+   "cle": "2026-12-16-gbp-cpi-y-y",
+   "avis": "Publiée la veille de la BoE, elle peut faire basculer un vote serré. L'essence a freiné les prix au Canada et aux États-Unis : je vois un léger risque sous 3,7 %.",
+   "issue": "en dessous",
+   "si_haut": "La hausse de jeudi devient presque sûre : la livre monte.",
+   "si_bas": "Le statu quo redevient possible jeudi : la livre baisse.",
+   "confiance": 2,
+   "titre_fr": "Inflation (CPI), sur un an"
+  },
+  {
+   "cle": "2026-12-16-usd-retail-sales-m-m",
+   "avis": "La baisse de l'essence réduit le total : Goldman Sachs voit -0,2 %, et seulement +0,2 % hors postes volatils, sous le consensus de +0,4 %. Léger risque de déception.",
+   "issue": "en dessous",
+   "si_haut": "Consommation solide : hausse de janvier plus probable, dollar en hausse.",
+   "si_bas": "Dollar en baisse, sauf si le groupe de contrôle reste solide.",
+   "confiance": 2,
+   "titre_fr": "Ventes au détail, sur un mois"
+  },
+  {
+   "cle": "2026-12-15-usd-core-ppi-m-m",
+   "avis": "J'attends 0,2 %, comme le consensus. Le détail compte, car santé et billets d'avion servent à calculer l'inflation suivie par la Fed (PCE).",
+   "issue": "conforme",
+   "si_haut": "Inflation tenace : taux américains et dollar en hausse, or en baisse.",
+   "si_bas": "Pression en recul : le dollar rend une partie de ses gains, l'or respire.",
+   "confiance": 2,
+   "titre_fr": "Prix à la production sous-jacents, sur un mois"
+  },
+  {
+   "cle": "2026-12-15-gbp-unemployment-rate",
+   "avis": "Stable à 4,6 % selon le consensus. Les salaires, publiés en même temps et attendus à 3,4 % contre 3,6 %, peuvent compter davantage pour la BoE.",
+   "issue": "conforme",
+   "si_haut": "Emploi plus faible : les partisans du statu quo gagnent un argument, livre en baisse.",
+   "si_bas": "Emploi plus solide : la hausse de jeudi paraît plus sûre, livre en hausse.",
+   "confiance": 3,
+   "titre_fr": "Taux de chômage"
+  },
+  {
+   "cle": "2026-12-16-aud-employment-change",
+   "avis": "Après 43 500 emplois perdus, un rebond de 20 500 est prévu. L'économie ralentit : je vois un rebond plus faible. Le chômage (4,9 %) comptera autant que les créations.",
+   "issue": "en dessous",
+   "si_haut": "Rebond net : les paris sur des baisses de la RBA reculent, l'AUD rebondit vite.",
+   "si_bas": "Ralentissement confirmé : l'AUD marque un nouveau plus bas annuel.",
+   "confiance": 2,
+   "titre_fr": "Créations d'emplois"
+  },
+  {
+   "cle": "2026-12-16-nzd-gdp-q-q",
+   "avis": "Le consensus est à 0,5 %. ANZ voit environ 0,5 %, BNZ 0,4 % à cause du commerce de gros, du bâtiment et de l'industrie. Léger risque de déception.",
+   "issue": "en dessous",
+   "si_haut": "Une hausse de la RBNZ début 2027 devient plus probable : le NZD monte.",
+   "si_bas": "La RBNZ peut attendre : le NZD baisse.",
+   "confiance": 2,
+   "titre_fr": "PIB, sur un trimestre"
+  }
+ ],
+ "risques": [
+  {
+   "titre": "Rebond brutal de l'euro et de l'AUD",
+   "detail": "Les ventes à découvert sont fortes (centiles 6 et 10). Un ton ferme de la BCE ou un bon emploi australien forcerait des rachats rapides."
+  },
+  {
+   "titre": "Intervention du Japon sur le yen",
+   "detail": "Près de 162 par dollar, Tokyo menace d'agir. Une intervention ferait chuter USD/JPY et pèserait sur le dollar en général."
+  },
+  {
+   "titre": "Iran et détroit d'Ormuz",
+   "detail": "Une escalade ferait monter le pétrole : soutien au CAD, pression sur l'euro. L'or pourrait baisser, si elle renforce l'attente de hausses de taux."
+  },
+  {
+   "titre": "Nouvelle chute des valeurs technologiques",
+   "detail": "Les trois grands indices américains ont perdu environ 3 % jeudi dernier. Une rechute aiderait le dollar, le yen et le franc, contre l'AUD et le NZD."
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Réserve fédérale, communiqué du 9 décembre 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "titre": "CNBC, décision de la Fed et conférence de Warsh",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+  },
+  {
+   "titre": "BLS, rapport sur l'emploi américain de novembre",
+   "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+  },
+  {
+   "titre": "Reuters, sondage BCE du 9 décembre",
+   "url": "https://finance.yahoo.com/economy/policy/articles/ecb-hike-rates-december-17-144653662.html"
+  },
+  {
+   "titre": "Reuters, sondage BoE du 11 décembre",
+   "url": "https://www.investing.com/news/economy-news/boe-to-hike-rates-to-425-on-december-17-majority-view-flips-from-hold-reuters-poll-5081891"
+  },
+  {
+   "titre": "Investing.com, BoE vue par Goldman Sachs et Deutsche Bank",
+   "url": "https://finance.yahoo.com/economy/policy/articles/boe-preview-economists-expect-december-082524481.html"
+  },
+  {
+   "titre": "CBC, inflation canadienne de novembre",
+   "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429"
+  },
+  {
+   "titre": "investingLive, décision de la RBNZ du 9 décembre",
+   "url": "https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/"
+  },
+  {
+   "titre": "RBA, conférence de presse du 8 décembre",
+   "url": "https://www.rba.gov.au/speeches/2026/mc-gov-2026-12-08.html"
+  },
+  {
+   "titre": "swissinfo, décision de la BNS du 10 décembre",
+   "url": "https://www.swissinfo.ch/eng/snb-steps-up-inflation-vigilance-but-keeps-rate-at-zero-again/92518388"
+  },
+  {
+   "titre": "Jiji Press, avertissement de Tokyo sur le yen",
+   "url": "https://jen.jiji.com/business/economy/2026121101182/"
+  },
+  {
+   "titre": "ActionForex, marché des changes du 14 décembre",
+   "url": "https://www.actionforex.com/action-insight/market-overview/664135-dollar-leads-fx-markets-higher-as-rba-cut-bets-weigh-on-aussie-and-canada-cpi-hits-loonie/"
+  },
+  {
+   "titre": "ActionForex, BoE, BCE et EUR/GBP",
+   "url": "https://www.actionforex.com/action-insight/market-overview/664029-eur-gbp-breakout-hinges-on-uk-data-and-divided-boe-not-ecb/"
+  },
+  {
+   "titre": "FXStreet, franc suisse et chances d'une hausse en mars",
+   "url": "https://www.fxstreet.com/news/swiss-franc-plunges-as-banks-weigh-march-snb-rate-hike-prospects-202612101753"
+  },
+  {
+   "titre": "World Gold Council, achats des banques centrales en octobre",
+   "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october"
+  }
+ ]
+}
